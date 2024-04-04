@@ -14,7 +14,13 @@ Controle de Fluxo Aprimorado: Implementamos uma lógica para interromper as tran
 
 Exibição de Resultados: Reorganizamos as instruções de impressão para que os saldos das contas sejam exibidos após cada operação de transferência. Dessa forma, facilitamos o acompanhamento do processo e a identificação de eventuais problemas.
 
+
+
+
 o código:
+
+
+
 
 #define _GNU_SOURCE
 #include <stdlib.h>
@@ -104,4 +110,8 @@ int main() {
     return 0;
 }
 
+
+![print prj so](https://github.com/carvalhofeliipe/PROJ1--Concorr-ncia/assets/125514482/f4854fb3-698a-41c9-8e45-679b155d95e8)
+
  
+![print prj so 2](https://github.com/carvalhofeliipe/PROJ1--Concorr-ncia/assets/125514482/88798dd3-af2f-4fc9-9183-286783939f86)
